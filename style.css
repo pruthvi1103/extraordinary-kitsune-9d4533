@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #111;
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: black;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(black, #222);
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: orange;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 50px;
+  text-align: center;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  background: #222;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* WHY */
+.why {
+  padding: 50px;
+  text-align: center;
+}
+
+/* CONTACT */
+.contact {
+  padding: 50px;
+  text-align: center;
+  background: #222;
+}
+.whatsapp{
+    position:  fixed;
+    bottom: 20px;
+    right:  20px;
+    
+
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+.card img {
+   
+  width: 50%;
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .products {
+    padding: 20px;
+  }
+
+  .card {
+    margin: 10px 0;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+form input, form textarea {
+  width: 80%;
+  padding: 10px;
+  margin: 5px;
+}
+
+form button {
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: black;
+}
+nav a:hover {
+  color: orange;
+}
+
+button:hover {
+  background: #ff8800;
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(255, 165, 0, 0.3);
+}
